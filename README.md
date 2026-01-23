@@ -1,2 +1,2 @@
-# clock-launcher
+# ClockTab
 the app for old tab
