@@ -16,16 +16,16 @@ The app replaces the standard Android launcher experience with a clean, distract
 	•	📱 Optimized for low-performance devices
 	•	🧠 Simple UX inspired by kiosk / dashboard systems
 <p align="center">
-  <img src="screenshots/home.png" width="420">
-  <img src="screenshots/apps.png" width="420">
+  <img src="screenshots/home.png" width="400">
+  <img src="screenshots/apps.png" width="400">
 </p>
 <p align="center">
-  <img src="screenshots/music.png" width="420">
-  <img src="screenshots/night-mode.png" width="420">
+  <img src="screenshots/music.png" width="400">
+  <img src="screenshots/night-mode.png" width="400">
 </p>
 <p align="center">
-  <img src="screenshots/settings.png" width="420">
-  <img src="screenshots/launcher.png" width="420">
+  <img src="screenshots/settings.png" width="400">
+  <img src="screenshots/launcher.png" width="400">
 </p>
 
 #  🎯 Goal of the Project
