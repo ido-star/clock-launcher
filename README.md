@@ -45,7 +45,7 @@ The app replaces the standard Android launcher experience with a clean, distract
 #  Installation:
 
 
-## 1. Enable download mode from unknown sources in set
+## 1. Enable download mode from unknown sources in settings
 [Samsung](https://www.samsung.com/ae/support/mobile-devices/how-to-enable-permission-to-install-apps-from-unknown-source-on-my-samsung-phone/)
 
 [Xiaomi](https://www.mi.com/uk/support/article/KA-33144/?srsltid=AfmBOor5yWyD7jfkpUFvJnJMrgpWWRQDiXMr5BFJnmz_eF8XRrWGie4j)
