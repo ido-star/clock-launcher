@@ -15,15 +15,27 @@ The app replaces the standard Android launcher experience with a clean, distract
 	•	🎨 Auto-changing background
 	•	📱 Optimized for low-performance devices
 	•	🧠 Simple UX inspired by kiosk / dashboard systems
+<p align="center">
+  <img src="screenshots/home.png" width="420">
+  <img src="screenshots/apps.png" width="420">
+</p>
+<p align="center">
+  <img src="screenshots/music.png" width="420">
+  <img src="screenshots/night-mode.png" width="420">
+</p>
+<p align="center">
+  <img src="screenshots/settings.png" width="420">
+  <img src="screenshots/launcher.png" width="420">
+</p>
 
-# 🎯 Goal of the Project
+#  🎯 Goal of the Project
 
 ## This project was created to:
-      •	Reuse old Android tablets instead of throwing them away
+	  •	Reuse old Android tablets instead of throwing them away
       •	Provide a stable, minimal “OS-like” experience
       •	Avoid heavy animations and unnecessary background services
       •	Act as a launcher, not a regular app
-Perfect for:
+## Perfect for:
 
 	•	Wall dashboards
 	•	Desk clocks
@@ -33,7 +45,7 @@ Perfect for:
 #  Installation:
 
 
-## 1. Enable download mode from unknown sources in settings
+## 1. Enable download mode from unknown sources in set
 [Samsung](https://www.samsung.com/ae/support/mobile-devices/how-to-enable-permission-to-install-apps-from-unknown-source-on-my-samsung-phone/)
 
 [Xiaomi](https://www.mi.com/uk/support/article/KA-33144/?srsltid=AfmBOor5yWyD7jfkpUFvJnJMrgpWWRQDiXMr5BFJnmz_eF8XRrWGie4j)
